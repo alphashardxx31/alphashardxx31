@@ -1,16 +1,13 @@
-## Hi there 👋
+### hey, i'm alphashardxx31 👋
 
-<!--
-**alphashardxx31/alphashardxx31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast turning messy datasets into clear, actionable stories. Based in Singapore.
 
-Here are some ideas to get you started:
+- learning DuckDB the slow way
+- rewrites it once, then leaves it alone
+- shipping small and often
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=alphashardxx31&hide_border=true&theme=react-dark" alt="Contribution graph" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=alphashardxx31&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=onedark" alt="alphashardxx31 GitHub stats" />
+
+<img src="https://img.shields.io/badge/Pandas-2dd4bf?style=for-the-badge&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Python-2dd4bf?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SQL-2dd4bf?style=for-the-badge&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/NumPy-2dd4bf?style=for-the-badge&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Jupyter-2dd4bf?style=for-the-badge&logoColor=white" alt="Jupyter" />
